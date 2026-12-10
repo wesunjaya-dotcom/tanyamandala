@@ -1,0 +1,15 @@
+.venv
+__pycache__
+.env
+*.pyc
+.pytest_cache
+.coverage
+.git
+.gitignore
+README.md
+run.bat
+run.sh
+*.log
+.dockerignore
+Dockerfile
+railway.json
